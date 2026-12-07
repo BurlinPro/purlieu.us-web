@@ -45,8 +45,20 @@ export const TRACKS: Track[] = [
       'credit-scoring-unbanked-philippines',
       'open-finance-open-data-philippine-lenders',
       'afasa-fraud-balance-sheet-philippine-banks',
+      'fscc-non-bank-lenders-watch',
     ],
-    categories: ['Financial Inclusion', 'Risk & Compliance'],
+    categories: ['Financial Inclusion', 'Risk & Compliance', 'Banking & Credit'],
+  },
+  {
+    slug: 'payments-and-settlement',
+    name: 'Payments & Settlement',
+    problem: 'Regulators are changing who can reach the payment rails and how money crosses borders, and every bank has to decide how it connects.',
+    color: '#4F4A7A',
+    slugs: [
+      'bsp-payment-rails-sponsorship-payment-initiation',
+      'local-currency-settlement-stablecoins-one-switch',
+    ],
+    categories: ['Payments'],
   },
   {
     slug: 'capital-and-ownership',
@@ -96,8 +108,8 @@ export const TRACKS: Track[] = [
     name: 'Building at the Frontier',
     problem: "You're rebuilding after disruption, or building where the rules aren't written yet.",
     color: '#2F6B5E',
-    slugs: ['building-at-the-frontier', 'start-over-strong'],
-    categories: ['Strategy'],
+    slugs: ['building-at-the-frontier', 'start-over-strong', 'job-tenure-four-years-hiring-older-workers'],
+    categories: ['Strategy', 'Workforce & Experience'],
   },
 ]
 
