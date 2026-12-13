@@ -108,7 +108,7 @@ export const TRACKS: Track[] = [
     name: 'Building at the Frontier',
     problem: "You're rebuilding after disruption, or building where the rules aren't written yet.",
     color: '#2F6B5E',
-    slugs: ['building-at-the-frontier', 'start-over-strong', 'job-tenure-four-years-hiring-older-workers'],
+    slugs: ['building-at-the-frontier', 'start-over-strong', 'job-tenure-four-years-hiring-older-workers', 'ai-older-workers-experience-packaging'],
     categories: ['Strategy', 'Workforce & Experience'],
   },
 ]

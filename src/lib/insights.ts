@@ -6,6 +6,7 @@ import { roadPackerPosts } from '@/content/insights/roadpacker'
 import { paymentsPosts } from '@/content/insights/payments'
 import { nonBankLendersPost } from '@/content/insights/nonbank-lenders'
 import { tenurePost } from '@/content/insights/workforce'
+import { aiOlderWorkersPost } from '@/content/insights/ai-older-workers'
 
 // The November 5 articles share a date, so array order decides which lead "Latest"
 // and the home page. One from each series goes first.
@@ -13,6 +14,7 @@ const [farmRoads, ...moreRoadPacker] = roadPackerPosts
 const [msmeLoans, ...moreCapital] = capitalPosts
 
 export const insights: InsightPost[] = [
+  aiOlderWorkersPost,
   nonBankLendersPost,
   tenurePost,
   ...paymentsPosts,
